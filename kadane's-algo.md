@@ -1,4 +1,4 @@
-kadane's algorithm is used to find the contiguous subarray that has maximum sum. 
+kadane's algorithm is used to find the contiguous subarray that has maximum sum. `\n`
 i will explain everything intuitively. 
 kadane's algorithm is very efficient because it has O(N) time complexity and O(1) space complexity.
 So, what makes its time complexity O(N)?
