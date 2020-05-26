@@ -3,3 +3,5 @@
 * https://www.hackerearth.com/practice/math/number-theory/basic-number-theory-2/tutorial/
 ## Errichto's guide on number theory
 * https://github.com/Errichto/contest_library/blob/master/number_theory.cpp
+## Competitive Programmer's Handbook
+* https://cses.fi/book/book.pdf
