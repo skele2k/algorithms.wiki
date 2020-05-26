@@ -5,3 +5,5 @@
 * https://github.com/Errichto/contest_library/blob/master/number_theory.cpp
 ## Competitive Programmer's Handbook
 * https://cses.fi/book/book.pdf
+## Codeforces article about Modular Arithmetics
+* https://codeforces.com/blog/entry/72527
