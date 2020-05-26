@@ -4,6 +4,7 @@
 ## Errichto's guide on number theory
 * https://github.com/Errichto/contest_library/blob/master/number_theory.cpp
 ## Competitive Programmer's Handbook
+Number theory starts at page 201  
 * https://cses.fi/book/book.pdf
 ## Codeforces article about Modular Arithmetics
 * https://codeforces.com/blog/entry/72527
