@@ -5,5 +5,5 @@
 ## atcoder articles
 * https://atcoder.jp/contests/dp
 ## codeforce articles
-https://codeforces.com/blog/entry/67679
-https://codeforces.com/blog/entry/43256
+https://codeforces.com/blog/entry/67679  
+https://codeforces.com/blog/entry/43256  
