@@ -8,3 +8,4 @@ Number theory starts at page 201
 * https://cses.fi/book/book.pdf
 ## Codeforces article about Modular Arithmetics
 * https://codeforces.com/blog/entry/72527
+* https://artofproblemsolving.com/community/c90633h1291397
